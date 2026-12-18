@@ -13,6 +13,6 @@ via GitHub Pages. Static HTML (no build step).
   `#2563EB` / hover `#1D4ED8`, Geist (text and headings, 600) and JetBrains Mono served from `fonts/` (OFL), section labels
   in teal monospace capitals (`--progress-ink`, `#0F766E`). No Google Fonts; `og.png` is in the same style (re-rendered 2026-12-11).
 - `fonts/` — Latin subsets of Geist and JetBrains Mono, copied from `asvanlabs-site/fonts/`.
-- `og.png` — the social card (1200×630; the docs carry the same file as `docs/assets/og.png`), rendered from `brand/og.html` with Playwright at 1200×630, scale 1 (recipe: `tdb-internal/docs/decisions/handover-2026-11-11.md`); edit the HTML, never the PNG; `media/` — the 60-second tour video (`tour.webm`, `tour.mp4`, `tour-poster.jpg`), recorded on the community 0.18.4 image with `tdb-internal/scripts/record_demo/record_demo.sh <version>`; re-record it, never edit the files, and update the caption in `index.html`
+- `og.png` — the social card (1200×630; the docs carry the same file as `docs/assets/og.png`), rendered from `brand/og.html` with Playwright at 1200×630, scale 1; edit the HTML, never the PNG; `media/` — the 60-second tour video (`tour.webm`, `tour.mp4`, `tour-poster.jpg`), recorded on the community 0.18.4 image; re-record it, never edit the files, and update the caption in `index.html`
 
 Edit `index.html` and push to `main`; GitHub Pages redeploys automatically.

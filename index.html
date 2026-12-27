@@ -639,7 +639,7 @@
           <ul><li>A 100-row answer: 10,412 → 6,868 tokens</li><li>A 30-table schema: 5,235 → 3,025 tokens</li><li>Same answers on all 21 test questions</li></ul>
         </div>
         <div class="stage-panel" role="tabpanel" id="p-aud" aria-labelledby="t-aud" tabindex="0" hidden>
-          <div><h3>Keep the evidence.</h3><p>Every query, refusal and failure is written to a log on your infrastructure, naming the caller and the AI client, and chained so an edit is detectable.</p><a href="https://docs.tdb.asvanlabs.com/security/audit/">Audit log →</a><figure class="shot"><a href="media/lc-audit.webp"><img src="media/lc-audit.webp" width="1244" height="404" alt="The last three audit entries: a query naming its MCP client, a refused API key and a refused write." loading="lazy" decoding="async"></a></figure></div>
+          <div><h3>Keep the evidence.</h3><p>Every query, refusal and failure, and every change to a key or a source, is written to a log on your infrastructure, naming who did it, and chained so an edit is detectable.</p><a href="https://docs.tdb.asvanlabs.com/security/audit/">Audit log →</a><figure class="shot"><a href="media/lc-audit.webp"><img src="media/lc-audit.webp" width="1244" height="404" alt="The last three audit entries: a query naming its MCP client, a refused API key and a refused write." loading="lazy" decoding="async"></a></figure></div>
           <ul><li>Hash-chained entries with on-demand verification</li><li>Refusals and failures recorded, not just successes</li><li>An option to keep values in SQL out of the log</li><li>Incremental export to Splunk or S3</li></ul>
         </div>
       </div>
@@ -783,7 +783,7 @@
           </div>
           <h3 class="req-group">Audit and operations</h3>
           <div class="reqs">
-            <div class="req"><h3>Audit evidence</h3><span class="pill ok">Ships</span><p>Evidence for SOC 2, HIPAA and EU AI Act reviews: a hash-chained log naming the caller and AI client of every query, refusal and failure, with values in SQL kept out if you choose, verification, sealed retention, Splunk and S3 export.</p></div>
+            <div class="req"><h3>Audit evidence</h3><span class="pill ok">Ships</span><p>Evidence for SOC 2, HIPAA and EU AI Act reviews: a hash-chained log naming the caller and AI client of every query, refusal and failure, and who changed a key or a source, with values in SQL kept out if you choose, verification, sealed retention, Splunk and S3 export.</p></div>
             <div class="req"><h3>Observability</h3><span class="pill ok">Ships</span><p>Prometheus metrics and a health check.</p></div>
             <div class="req"><h3>Limits on every query</h3><span class="pill ok">Ships</span><p>Rows, result size and running time are limited, and queries on files run under a memory limit of their own, so one query cannot take the server down. Free edition included.</p></div>
           </div>

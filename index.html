@@ -785,6 +785,7 @@
           <div class="reqs">
             <div class="req"><h3>Audit evidence</h3><span class="pill ok">Ships</span><p>Evidence for SOC 2, HIPAA and EU AI Act reviews: a hash-chained log naming the caller and AI client of every query, refusal and failure, with values in SQL kept out if you choose, verification, sealed retention, Splunk and S3 export.</p></div>
             <div class="req"><h3>Observability</h3><span class="pill ok">Ships</span><p>Prometheus metrics and a health check.</p></div>
+            <div class="req"><h3>Limits on every query</h3><span class="pill ok">Ships</span><p>Rows, result size and running time are limited, and queries on files run under a memory limit of their own, so one query cannot take the server down. Free edition included.</p></div>
           </div>
           <h3 class="req-group">Agents, BI tools and scale</h3>
           <div class="reqs">
@@ -872,7 +873,7 @@
             <ul>
               <li>One CSV data source</li>
               <li>REST + MCP (<code>query_source</code>), MCP spec 2026-07-28</li>
-              <li>Read-only SQL, 1,000-row ceiling</li>
+              <li>Read-only SQL with row, size and time limits</li>
               <li>Lean Mode: smaller results for agents</li>
               <li>Local audit log (NDJSON)</li>
               <li>Auto schema detection · CLI · OpenAPI</li>
